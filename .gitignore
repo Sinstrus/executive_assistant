@@ -1,0 +1,27 @@
+# Profile files (contain personal information)
+profile/resume.md
+profile/linkedin_profile.txt
+profile/*.docx
+profile/*.pdf
+
+# Output files (generated deliverables)
+outputs/
+
+# Task logs
+tasks/*.log
+
+# API keys and secrets
+.env
+*.key
+secrets/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
